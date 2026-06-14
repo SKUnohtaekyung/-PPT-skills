@@ -1,0 +1,13 @@
+# 런타임 산출물 / 개인 덱 작업물 (세션마다 생성 · 비공개)
+# 실제 발표 자료·페이지 이미지·추출 텍스트 등 개인 콘텐츠가 쌓이는 곳
+.ppt-design/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 임시 렌더/덤프
+*_render/
+*_ppt_text_dump.txt
+*.tmp
